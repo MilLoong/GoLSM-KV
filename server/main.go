@@ -7,8 +7,8 @@ import (
 	"os/signal"
 	"syscall"
 
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/logger"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/logger"
 )
 
 func main() {

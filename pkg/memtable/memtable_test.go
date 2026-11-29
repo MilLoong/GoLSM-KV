@@ -3,7 +3,7 @@ package memtable
 import (
 	"fmt"
 	"testing"
-	"nailong-lsm-go/pkg/common"
+	"github.com/MilLoong/GoLSM-KV/pkg/common"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

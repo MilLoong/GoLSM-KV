@@ -1,7 +1,7 @@
 package skiplist
 
 import (
-	"nailong-lsm-go/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
 )
 
 // Node represents a node in the skip list

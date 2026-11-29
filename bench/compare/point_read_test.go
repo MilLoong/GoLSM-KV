@@ -12,8 +12,8 @@ import (
 	"github.com/syndtr/goleveldb/leveldb/filter"
 	"github.com/syndtr/goleveldb/leveldb/opt"
 	"github.com/syndtr/goleveldb/leveldb/util"
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/lsm"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/lsm"
 )
 
 type backend struct {

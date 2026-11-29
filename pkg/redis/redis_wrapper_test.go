@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"nailong-lsm-go/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

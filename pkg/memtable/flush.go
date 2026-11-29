@@ -2,8 +2,8 @@ package memtable
 
 import (
 	"fmt"
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
 )
 
 // FlushResult represents the result of flushing a MemTable to storage

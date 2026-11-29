@@ -4,8 +4,8 @@ import (
 	"encoding/binary"
 	"fmt"
 	"os"
-	"nailong-lsm-go/pkg/sst"
-	"nailong-lsm-go/pkg/utils"
+	"github.com/MilLoong/GoLSM-KV/pkg/sst"
+	"github.com/MilLoong/GoLSM-KV/pkg/utils"
 )
 
 func main() {

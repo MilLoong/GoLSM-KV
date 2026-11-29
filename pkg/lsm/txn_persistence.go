@@ -7,7 +7,7 @@ package lsm
 // 	"path/filepath"
 // 	"sync"
 
-// 	"nailong-lsm-go/pkg/wal"
+// 	"github.com/MilLoong/GoLSM-KV/pkg/wal"
 // )
 
 // // TransactionPersistence handles transaction state persistence

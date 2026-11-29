@@ -9,15 +9,15 @@ import (
 	"sync/atomic"
 	"time"
 
-	"nailong-lsm-go/pkg/cache"
-	"nailong-lsm-go/pkg/common"
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/iterator"
-	"nailong-lsm-go/pkg/logger"
-	"nailong-lsm-go/pkg/memtable"
-	"nailong-lsm-go/pkg/sst"
-	"nailong-lsm-go/pkg/utils"
-	"nailong-lsm-go/pkg/wal"
+	"github.com/MilLoong/GoLSM-KV/pkg/cache"
+	"github.com/MilLoong/GoLSM-KV/pkg/common"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/logger"
+	"github.com/MilLoong/GoLSM-KV/pkg/memtable"
+	"github.com/MilLoong/GoLSM-KV/pkg/sst"
+	"github.com/MilLoong/GoLSM-KV/pkg/utils"
+	"github.com/MilLoong/GoLSM-KV/pkg/wal"
 )
 
 // Engine represents the LSM-tree storage engine

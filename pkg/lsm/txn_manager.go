@@ -10,9 +10,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"nailong-lsm-go/pkg/common"
-	"nailong-lsm-go/pkg/utils"
-	"nailong-lsm-go/pkg/wal"
+	"github.com/MilLoong/GoLSM-KV/pkg/common"
+	"github.com/MilLoong/GoLSM-KV/pkg/utils"
+	"github.com/MilLoong/GoLSM-KV/pkg/wal"
 )
 
 // IsolationLevel represents the transaction isolation level

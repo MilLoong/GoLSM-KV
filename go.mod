@@ -1,4 +1,4 @@
-module nailong-lsm-go
+module github.com/MilLoong/GoLSM-KV
 
 go 1.21
 

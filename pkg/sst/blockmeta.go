@@ -3,7 +3,7 @@ package sst
 import (
 	"encoding/binary"
 	"hash/crc32"
-	"nailong-lsm-go/pkg/utils"
+	"github.com/MilLoong/GoLSM-KV/pkg/utils"
 )
 
 // BlockMeta represents metadata for a block in an SST file

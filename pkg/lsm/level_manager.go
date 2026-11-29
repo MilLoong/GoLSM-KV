@@ -7,13 +7,13 @@ import (
 	"strings"
 	"sync"
 
-	"nailong-lsm-go/pkg/cache"
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/iterator"
-	"nailong-lsm-go/pkg/logger"
-	"nailong-lsm-go/pkg/memtable"
-	"nailong-lsm-go/pkg/sst"
-	"nailong-lsm-go/pkg/utils"
+	"github.com/MilLoong/GoLSM-KV/pkg/cache"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/logger"
+	"github.com/MilLoong/GoLSM-KV/pkg/memtable"
+	"github.com/MilLoong/GoLSM-KV/pkg/sst"
+	"github.com/MilLoong/GoLSM-KV/pkg/utils"
 )
 
 // LevelManager manages multiple levels of SST files

@@ -3,8 +3,8 @@ package block
 import (
 	"encoding/binary"
 	"fmt"
-	"nailong-lsm-go/pkg/iterator"
-	"nailong-lsm-go/pkg/logger"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/logger"
 )
 
 // Block represents a data block in SST files

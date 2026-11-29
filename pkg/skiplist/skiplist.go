@@ -3,7 +3,7 @@ package skiplist
 import (
 	"math/rand"
 	"time"
-	"nailong-lsm-go/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
 )
 
 const (

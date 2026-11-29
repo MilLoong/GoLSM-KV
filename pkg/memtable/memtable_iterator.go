@@ -2,7 +2,7 @@ package memtable
 
 import (
 	"container/heap"
-	"nailong-lsm-go/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
 )
 
 // MemTableIterator iterates over all entries in a MemTable (current + frozen tables)

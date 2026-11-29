@@ -5,9 +5,9 @@ import (
 	"log"
 	"time"
 
-	"nailong-lsm-go/pkg/common"
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/lsm"
+	"github.com/MilLoong/GoLSM-KV/pkg/common"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/lsm"
 )
 
 func main() {

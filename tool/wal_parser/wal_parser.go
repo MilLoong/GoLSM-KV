@@ -10,7 +10,7 @@ import (
 	"strings"
 	"time"
 
-	"nailong-lsm-go/pkg/wal"
+	"github.com/MilLoong/GoLSM-KV/pkg/wal"
 )
 
 func main() {

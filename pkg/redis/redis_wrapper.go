@@ -7,9 +7,9 @@ import (
 	"sync"
 	"time"
 
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/logger"
-	"nailong-lsm-go/pkg/lsm"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/logger"
+	"github.com/MilLoong/GoLSM-KV/pkg/lsm"
 )
 
 // RedisWrapper provides Redis-compatible interface on top of LSM engine

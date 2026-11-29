@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/lsm"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/lsm"
 )
 
 func TestConcurrentReadThroughput(t *testing.T) {

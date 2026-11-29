@@ -1,9 +1,9 @@
 package lsm
 
 import (
-	"nailong-lsm-go/pkg/common"
-	"nailong-lsm-go/pkg/utils"
-	"nailong-lsm-go/pkg/wal"
+	"github.com/MilLoong/GoLSM-KV/pkg/common"
+	"github.com/MilLoong/GoLSM-KV/pkg/utils"
+	"github.com/MilLoong/GoLSM-KV/pkg/wal"
 )
 
 // GetManager returns the transaction manager

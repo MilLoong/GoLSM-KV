@@ -2,10 +2,10 @@ package memtable
 
 import (
 	"sync"
-	"nailong-lsm-go/pkg/common"
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/iterator"
-	"nailong-lsm-go/pkg/skiplist"
+	"github.com/MilLoong/GoLSM-KV/pkg/common"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/skiplist"
 )
 
 // MemTable represents the in-memory table component of the LSM-tree

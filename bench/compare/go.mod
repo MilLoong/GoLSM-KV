@@ -1,10 +1,10 @@
-module nailong-lsm-comparison
+module github.com/MilLoong/GoLSM-KV/bench/compare
 
 go 1.21
 
 require (
 	github.com/syndtr/goleveldb v1.0.0
-	nailong-lsm-go v0.0.0
+	github.com/MilLoong/GoLSM-KV v0.0.0
 )
 
 require (
@@ -14,4 +14,4 @@ require (
 	golang.org/x/sys v0.0.0-20220715151400-c0bba94af5f8 // indirect
 )
 
-replace nailong-lsm-go => ../..
+replace github.com/MilLoong/GoLSM-KV => ../..

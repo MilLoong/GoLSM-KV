@@ -1,7 +1,7 @@
 package block
 
 import (
-	"nailong-lsm-go/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
 )
 
 // BlockIterator implements the Iterator interface for blocks with MVCC support

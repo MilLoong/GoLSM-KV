@@ -2,7 +2,7 @@ package skiplist
 
 import (
 	"sync"
-	"nailong-lsm-go/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
 )
 
 // SkipListIterator implements the Iterator interface for skip lists

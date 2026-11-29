@@ -3,11 +3,11 @@ package sst
 import (
 	"encoding/binary"
 	"os"
-	"nailong-lsm-go/pkg/block"
-	"nailong-lsm-go/pkg/cache"
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/iterator"
-	"nailong-lsm-go/pkg/utils"
+	"github.com/MilLoong/GoLSM-KV/pkg/block"
+	"github.com/MilLoong/GoLSM-KV/pkg/cache"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/iterator"
+	"github.com/MilLoong/GoLSM-KV/pkg/utils"
 )
 
 // SST represents a Sorted String Table file

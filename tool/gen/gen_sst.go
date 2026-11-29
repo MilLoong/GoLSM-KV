@@ -3,7 +3,7 @@ package main
 import (
 	"fmt"
 	"os"
-	"nailong-lsm-go/pkg/sst"
+	"github.com/MilLoong/GoLSM-KV/pkg/sst"
 )
 
 func main() {

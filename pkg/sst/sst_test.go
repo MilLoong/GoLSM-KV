@@ -7,9 +7,9 @@ import (
 	"sort"
 	"testing"
 
-	"nailong-lsm-go/pkg/cache"
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/utils"
+	"github.com/MilLoong/GoLSM-KV/pkg/cache"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/utils"
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"

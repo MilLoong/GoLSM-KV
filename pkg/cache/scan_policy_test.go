@@ -3,7 +3,7 @@ package cache
 import (
 	"testing"
 
-	"nailong-lsm-go/pkg/block"
+	"github.com/MilLoong/GoLSM-KV/pkg/block"
 )
 
 func TestBlockCacheScanResistance(t *testing.T) {

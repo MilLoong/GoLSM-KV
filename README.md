@@ -3,7 +3,7 @@
 > 原命名：Nailong-LSM-Go
 
 GoLSM-KV 是一个 **单机键值** 存储引擎，存储结构是 LSM Tree  
-它是 [Nailong-LSM](https://github.com/MilLoong/Nailong-LSM) 的 Go 实现，包路径是 `nailong-lsm-go/pkg`
+它是 [Nailong-LSM](https://github.com/MilLoong/Nailong-LSM) 的 Go 实现，包路径是 `github.com/MilLoong/GoLSM-KV/pkg`
 
 构建工具是 Go modules，在仓库根目录执行 `go build ./...` 编译，`go test ./...` 跑测试，`go run ./server` 启动 Redis 兼容服务，默认端口 `6379`。
 

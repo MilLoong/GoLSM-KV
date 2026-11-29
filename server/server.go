@@ -9,8 +9,8 @@ import (
 	"strings"
 	"sync"
 
-	"nailong-lsm-go/pkg/config"
-	"nailong-lsm-go/pkg/redis"
+	"github.com/MilLoong/GoLSM-KV/pkg/config"
+	"github.com/MilLoong/GoLSM-KV/pkg/redis"
 )
 
 // RedisServer represents a simple Redis server implementation
